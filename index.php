@@ -74,6 +74,7 @@ $conn->close();
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Borang Permohonan Cuti Pelajar</title>
+    <!-- Projek Borang Permohonan FASA 1 -->
 
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
